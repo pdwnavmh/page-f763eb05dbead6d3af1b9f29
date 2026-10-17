@@ -1,0 +1,361 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>小白云 Little — 一朵会陪你上网的小云</title><meta name="description" content="小白云 Little 是一款面向个人与小团队的代理工具，以米白与砖红的温和配色、纵向时间线般的引入方式，把订阅、设备、流媒体与工单整理成一目了然的清单。"><meta name="keywords" content="小白云,Little,代理工具,订阅套餐,流媒体解锁,设备同时在线,IPLC 专线,工单支持"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-a5be260f01.pjenwer.cn/"><meta property="og:type" content="website"><meta property="og:title" content="小白云 Little — 一朵会陪你上网的小云"><meta property="og:description" content="小白云 Little 是一款面向个人与小团队的代理工具，以米白与砖红的温和配色、纵向时间线般的引入方式，把订阅、设备、流媒体与工单整理成一目了然的清单。"><meta property="og:url" content="https://p-a5be260f01.pjenwer.cn/"><meta property="og:site_name" content="小白云(Little)"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-a5be260f01.pjenwer.cn/", "name": "小白云 Little — 一朵会陪你上网的小云", "description": "小白云 Little 是一款面向个人与小团队的代理工具，以米白与砖红的温和配色、纵向时间线般的引入方式，把订阅、设备、流媒体与工单整理成一目了然的清单。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="f763eb05dbead6d3af1b9f29:55556a3bd0e38510b00a92663b8d82e355f710a1f76424775ba4fe460245cf62:6ae4c70605a62570b1bc"></head><body id="top"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#f3ece1;color:#3a2a22;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:#b03a2e;text-decoration:none;border-bottom:1px solid currentColor}
+a:hover{color:#7a2418;border-color:currentColor}
+img,svg{display:block;max-width:100%}
+
+.layout{display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+
+aside.nav{position:sticky;top:0;align-self:start;height:100vh;border-right:3px solid #b03a2e;padding:48px 22px 40px;background:#ede2d2;overflow-y:auto}
+.brand-mark{font-size:13px;letter-spacing:.35em;color:#8a6d5c;text-transform:uppercase;margin-bottom:6px}
+.brand-name{display:block;font-size:28px;font-weight:700;letter-spacing:.05em;color:#3a2a22;line-height:1.1;margin-bottom:4px}
+.brand-sub{font-size:12px;color:#7a5a4a;letter-spacing:.1em;margin-bottom:36px}
+.nav-list{list-style:none}
+.nav-list li{margin:18px 0}
+.nav-list a{font-size:15px;color:#3a2a22;border-bottom:none;display:inline-block;padding-left:14px;border-left:3px solid transparent;transition:all .2s}
+.nav-list a.active,.nav-list a:hover{border-left-color:#b03a2e;color:#b03a2e}
+.nav-foot{margin-top:48px;font-size:12px;color:#8a6d5c;line-height:1.6;border-top:1px dashed #b03a2e;padding-top:16px}
+
+main.content{padding:0 56px 80px;background:#f3ece1;max-width:100%;overflow:hidden}
+
+.hero{padding:96px 0 72px;border-bottom:3px solid #b03a2e;position:relative}
+.hero .stamp{font-size:12px;letter-spacing:.3em;color:#b03a2e;text-transform:uppercase;margin-bottom:28px}
+.hero h1{font-size:44px;line-height:1.25;color:#3a2a22;font-weight:700;max-width:680px;margin-bottom:24px}
+.hero .lede{font-size:17px;color:#5b4438;max-width:620px;margin-bottom:36px}
+.hero .lede em{font-style:normal;color:#b03a2e;font-weight:600}
+
+.timeline{position:relative;padding-left:36px;border-left:2px solid #b03a2e;margin-top:40px}
+.timeline .stop{position:relative;margin-bottom:28px;padding-bottom:8px}
+.timeline .stop::before{content:"";position:absolute;left:-46px;top:6px;width:14px;height:14px;background:#f3ece1;border:3px solid #b03a2e;border-radius:50%}
+.timeline .stop:last-child::before{background:#b03a2e}
+.timeline .stop time{display:block;font-size:12px;letter-spacing:.2em;color:#b03a2e;font-weight:600;margin-bottom:4px}
+.timeline .stop p{font-size:15px;color:#3a2a22}
+
+section.block{padding:72px 0;border-bottom:2px solid #d9c4ad}
+section.block:last-child{border-bottom:none}
+.section-tag{display:inline-block;font-size:12px;letter-spacing:.3em;color:#b03a2e;text-transform:uppercase;border:2px solid #b03a2e;padding:4px 10px;margin-bottom:20px}
+section h2{font-size:32px;color:#3a2a22;margin-bottom:14px;letter-spacing:.02em;line-height:1.3}
+section h3{font-size:20px;color:#3a2a22;margin:28px 0 12px}
+section .intro{font-size:16px;color:#5b4438;max-width:620px;margin-bottom:36px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{border:3px solid #3a2a22;background:#f3ece1;padding:28px 24px;border-radius:0}
+.card .label{font-size:12px;letter-spacing:.25em;color:#b03a2e;text-transform:uppercase;margin-bottom:10px;font-weight:600}
+.card h3{font-size:20px;margin:6px 0 14px;color:#3a2a22}
+.card p{font-size:15px;color:#5b4438;margin-bottom:10px}
+.card p:last-child{margin-bottom:0}
+.card ul{list-style:none;margin-top:8px}
+.card ul li{font-size:14px;color:#5b4438;padding:4px 0 4px 18px;position:relative}
+.card ul li::before{content:"—";position:absolute;left:0;color:#b03a2e;font-weight:700}
+
+ol.steps{list-style:none;counter-reset:step;margin-top:24px}
+ol.steps li{counter-increment:step;position:relative;padding:22px 24px 22px 80px;border:3px solid #3a2a22;margin-bottom:18px;background:#f3ece1}
+ol.steps li::before{content:counter(step,decimal-leading-zero);position:absolute;left:24px;top:22px;font-size:24px;font-weight:700;color:#b03a2e;letter-spacing:.05em}
+ol.steps li h3{font-size:17px;margin:0 0 6px;color:#3a2a22}
+ol.steps li p{font-size:14px;color:#5b4438;margin:0}
+
+.plans{display:flex;flex-direction:column;gap:0;border:3px solid #3a2a22;background:#f3ece1;margin-top:24px}
+.plan-row{display:grid;grid-template-columns:200px 1.2fr 1fr 140px;border-bottom:3px solid #3a2a22}
+.plan-row:last-child{border-bottom:none}
+.plan-row > div{padding:24px 22px;border-right:2px solid #b03a2e;background:#f3ece1}
+.plan-row > div:last-child{border-right:none}
+.plan-row .ph{font-size:11px;letter-spacing:.3em;color:#8a6d5c;text-transform:uppercase;font-weight:600;margin-bottom:6px;display:none}
+.plan-row.head > div{background:#3a2a22;color:#f3ece1;padding:18px 22px;border-right:2px solid #b03a2e}
+.plan-row.head .h-name{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#f3ece1}
+.plan-row.head .h-features{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#f3ece1;text-align:center}
+.plan-row.head .h-price{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#f3ece1;text-align:center}
+.plan-row.head .h-cta{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#f3ece1;text-align:center}
+.plan-row .p-name .badge{display:inline-block;font-size:10px;letter-spacing:.2em;background:#b03a2e;color:#f3ece1;padding:2px 6px;margin-bottom:6px;font-weight:600}
+.plan-row .p-name strong{font-size:20px;color:#3a2a22;display:block;margin-bottom:6px;font-weight:700}
+.plan-row .p-name span{font-size:13px;color:#7a5a4a}
+.plan-row ul{list-style:none}
+.plan-row ul li{font-size:13px;color:#3a2a22;padding:5px 0 5px 16px;position:relative;line-height:1.5}
+.plan-row ul li::before{content:"·";position:absolute;left:4px;color:#b03a2e;font-weight:700;font-size:18px;line-height:1}
+.plan-row .p-price{text-align:center;font-size:18px;color:#b03a2e;font-weight:700;display:flex;flex-direction:column;justify-content:center}
+.plan-row .p-price small{display:block;font-size:12px;color:#7a5a4a;font-weight:400;margin-top:6px;letter-spacing:.05em}
+.plan-row .p-cta{text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px}
+.btn{display:inline-block;background:#b03a2e;color:#f3ece1;padding:10px 18px;font-size:13px;letter-spacing:.15em;text-transform:uppercase;font-weight:600;border:2px solid #b03a2e;border-bottom:2px solid #b03a2e;cursor:pointer}
+.btn:hover{background:#7a2418;border-color:#7a2418}
+.btn.ghost{background:transparent;color:#3a2a22;border:2px solid #3a2a22}
+.plan-row.featured{background:#ede2d2}
+.plan-row.featured > div{background:#ede2d2}
+
+ol.faq{list-style:none;counter-reset:faq;margin-top:24px}
+ol.faq li{counter-increment:faq;border:3px solid #3a2a22;padding:24px 26px 24px 80px;margin-bottom:18px;position:relative;background:#f3ece1}
+ol.faq li::before{content:"Q" counter(faq,decimal-leading-zero);position:absolute;left:24px;top:24px;font-size:18px;font-weight:700;color:#b03a2e;letter-spacing:.05em}
+ol.faq li h3{font-size:17px;color:#3a2a22;margin-bottom:10px;line-height:1.4}
+ol.faq li p{font-size:14px;color:#5b4438}
+
+.kv{display:grid;grid-template-columns:1fr 1fr;border:3px solid #3a2a22;margin-top:24px}
+.kv > div{padding:22px 24px;border-right:2px solid #b03a2e}
+.kv > div:last-child{border-right:none}
+.kv .k{font-size:11px;letter-spacing:.3em;color:#b03a2e;text-transform:uppercase;margin-bottom:6px;font-weight:600}
+.kv .v{font-size:15px;color:#3a2a22}
+
+.notes{margin-top:32px;font-size:13px;color:#7a5a4a;line-height:1.8;border-left:3px solid #b03a2e;padding:8px 0 8px 18px}
+
+footer.foot{margin-top:60px;padding:32px 0;border-top:3px solid #b03a2e;display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;font-size:12px;color:#7a5a4a;letter-spacing:.1em}
+footer.foot a{border-bottom:none}
+
+@media (max-width:960px){
+.layout{grid-template-columns:1fr}
+aside.nav{position:relative;height:auto;border-right:none;border-bottom:3px solid #b03a2e;padding:24px 20px}
+.brand-sub{margin-bottom:18px}
+.nav-list{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.nav-list li{margin:6px 0}
+.nav-list a{padding:4px 8px;border-left:none;border:2px solid transparent}
+.nav-list a.active,.nav-list a:hover{border-color:#b03a2e}
+.nav-foot{display:none}
+main.content{padding:0 24px 60px}
+.hero{padding:56px 0 44px}
+.hero h1{font-size:30px}
+.plan-row{grid-template-columns:1fr;border-bottom:0}
+.plan-row > div{border-right:none;border-bottom:2px solid #b03a2e}
+.plan-row > div:last-child{border-bottom:none}
+.plan-row.head{display:none}
+.kv{grid-template-columns:1fr}
+.kv > div{border-right:none;border-bottom:2px solid #b03a2e}
+.kv > div:last-child{border-bottom:none}
+.cards{grid-template-columns:1fr}
+section h2{font-size:24px}
+.cards .card,ol.steps li,ol.faq li{padding-left:22px}
+.cards .card .label,ol.steps li::before,ol.faq li::before{position:relative;left:auto;top:auto;display:block;margin-bottom:10px}
+}
+</style><div class="layout">
+<aside class="nav" aria-label="主导航">
+<span class="brand-mark">EST · 2025</span>
+<span class="brand-name">小白云</span>
+<span class="brand-sub">Little Cloud Proxy</span>
+<ul class="nav-list">
+<li><a href="#intro" class="active">认识一下</a></li>
+<li><a href="#how">怎么用</a></li>
+<li><a href="#plans">订阅方案</a></li>
+<li><a href="#inside">里面有什么</a></li>
+<li><a href="#notes">使用须知</a></li>
+<li><a href="#faq">常见问题</a></li>
+</ul>
+<div class="nav-foot">一朵愿意陪你慢慢连的小云。<br>工作日 10:00 — 22:00 在线。</div>
+</aside>
+<main class="content" id="top">
+
+<section class="hero" id="intro">
+<span class="stamp">CHAPTER 01 · 关于小白云</span>
+<h1>小白云(Little) · 一朵不催你加速的小云，愿意陪你慢慢连上。</h1>
+<p class="lede">小白云 Little 是一款面向<em>个人与小团队</em>的代理订阅服务。我们没有花哨的炫技，只想把节点状态、流量余额、设备数量和工单进度整理成你看得懂的清单。打开它，像是打开一本写满注释的小册子——每一页都有来由。</p>
+<div class="timeline" aria-label="小白云的成长时间线">
+<div class="stop">
+<time>2025 · 03</time>
+<p>三位老朋友在杭州一间不到 20㎡的小屋里，搭起第一台代理节点，名字就叫"小白云"。</p>
+</div>
+<div class="stop">
+<time>2025 · 06</time>
+<p>上线自研的订阅链接解析面板，把"流量还剩多少"这件事直接摆在首页。</p>
+</div>
+<div class="stop">
+<time>2025 · 09</time>
+<p>推出<strong>基础版 / 旗舰版 / 团队版</strong>三档订阅，固定价目、没有浮动计费。</p>
+</div>
+<div class="stop">
+<time>2025 · 12</time>
+<p>把 IPLC 专线接入旗舰版节点池，专为长时间在线的用户做长连接优化。</p>
+</div>
+<div class="stop">
+<time>2026 · 至今</time>
+<p>把每天的工单回复时长写进状态页——你想知道的事，我们也想被你看见。</p>
+</div>
+</div>
+</section>
+
+<section class="block" id="how">
+<span class="section-tag">CHAPTER 02 · 使用步骤</span>
+<h2>从点开链接到连上网，一共四步。</h2>
+<p class="intro">我们尽量不让设置过程变成一场考试。下面是大多数用户第一次开通到第一次连上节点的全过程，平均耗时约 8 分钟。</p>
+<ol class="steps">
+<li>
+<h3>挑选订阅方案</h3>
+<p>在<a href="#plans">下方方案列表</a>里挑一个最贴合你日常使用习惯的等级。已订阅过的朋友可以直接登录续费，新用户选好后填写邮箱即可收到订阅链接。</p>
+</li>
+<li>
+<h3>收到订阅链接</h3>
+<p>邮箱里会收到一串以 <code>ss://</code> 或 <code>vless://</code> 开头的链接。复制它，下一步要用。</p>
+</li>
+<li>
+<h3>导入客户端</h3>
+<p>把链接粘贴到你常用的客户端里——常见客户端名称、版本号和导入入口在"使用须知"区块写明。请只从你完全信任的渠道获取客户端，切勿使用来源不明的修改版。</p>
+</li>
+<li>
+<h3>挑选节点连上</h3>
+<p>客户端里会列出本套餐包含的可用节点，按延迟从低到高排序。首次连上后建议保持客户端在后台运行，让连接建立得更稳。</p>
+</li>
+</ol>
+</section>
+
+<section class="block" id="plans">
+<span class="section-tag">CHAPTER 03 · 订阅方案</span>
+<h2>三档套餐，逐行展开一目了然。</h2>
+<p class="intro">我们把每一档方案都铺成一行行可对比的清单——名字写左边、权益在中间、价格在右侧，方便你截图发给朋友一起讨论。所有价格仅供中国大陆地区参考，按月或按年付款均使用人民币结算。</p>
+<div class="plans" role="table" aria-label="小白云 Little 订阅方案对比">
+<div class="plan-row head" role="row">
+<div role="columnheader" class="h-name">方案</div>
+<div role="columnheader" class="h-features">包含权益</div>
+<div role="columnheader" class="h-price">价格</div>
+<div role="columnheader" class="h-cta">下一步</div>
+</div>
+<div class="plan-row" role="row">
+<div class="p-name" role="cell">
+<span>BASE</span>
+<strong>基础版</strong>
+<span>写给 1—2 台设备的日常用户</span>
+</div>
+<ul role="cell">
+<li>每月 100GB 极速流量</li>
+<li>支持 3 台设备同时在线</li>
+<li>解锁基础流媒体</li>
+<li>普通线路节点池</li>
+</ul>
+<div class="p-price" role="cell">¥15/月<small>按年付仅需 ¥150/年</small></div>
+<div class="p-cta" role="cell"><a class="btn ghost" href="#faq">了解细节</a></div>
+</div>
+<div class="plan-row featured" role="row">
+<div class="p-name" role="cell">
+<span class="badge">编辑推荐</span>
+<strong>旗舰版</strong>
+<span>写给每天都在线的重度用户</span>
+</div>
+<ul role="cell">
+<li>每月 300GB 极速流量</li>
+<li>支持 5 台设备同时在线</li>
+<li>全节点原生流媒体解锁</li>
+<li>IPLC 专线游戏加速优化</li>
+<li>7×24 优先工单支持</li>
+</ul>
+<div class="p-price" role="cell">¥35/月<small>按年付仅需 ¥350/年</small></div>
+<div class="p-cta" role="cell"><a class="btn" href="#faq">选这档</a></div>
+</div>
+<div class="plan-row" role="row">
+<div class="p-name" role="cell">
+<span>TEAM</span>
+<strong>团队版</strong>
+<span>写给小工作室与小团队</span>
+</div>
+<ul role="cell">
+<li>每月 1000GB 极速流量</li>
+<li>支持 20 台设备同时在线</li>
+<li>VIP 专属高带宽节点</li>
+<li>支持企业定制路由</li>
+<li>专属客户经理服务</li>
+</ul>
+<div class="p-price" role="cell">¥85/月<small>按年付仅需 ¥850/年</small></div>
+<div class="p-cta" role="cell"><a class="btn ghost" href="#faq">联系我们</a></div>
+</div>
+</div>
+<p class="notes">所有套餐均为订阅制，到期前 7 天会发邮件提醒；自动续费可在订阅后台随时关闭。年付价格约为月付的 8.3 折，仅作为常见支付模式参考。</p>
+</section>
+
+<section class="block" id="inside">
+<span class="section-tag">CHAPTER 04 · 里面有什么</span>
+<h2>订阅之后你能看到、用到的所有东西。</h2>
+<p class="intro">我们尽量把所有"打开以后会出现什么"写明白——下面是订阅生效后，你能在小白云后台和客户端里看到的常规项目。</p>
+<div class="cards">
+<div class="card">
+<div class="label">A · 个人面板</div>
+<h3>订阅状态</h3>
+<p>登录后左侧第一块就是订阅信息卡：到期时间、当月剩余流量、设备数、当前节点。你不需要点进任何子页面就能看到。</p>
+</div>
+<div class="card">
+<div class="label">B · 节点列表</div>
+<h3>可切换节点</h3>
+<p>每个套餐对应一组节点，按地区和线路类型分组。基础版对应普通线路；旗舰版额外开放 IPLC 专线；团队版可申请定制路由。</p>
+</div>
+<div class="card">
+<div class="label">C · 流量查询</div>
+<h3>每日流量明细</h3>
+<p>流量按天列出，可在面板里翻看过去 30 天的使用曲线，超过 80% 时会邮件提醒一次。</p>
+</div>
+<div class="card">
+<div class="label">D · 工单与回执</div>
+<h3>客服回复</h3>
+<p>基础版在工作时间内回复；旗舰版提供 7×24 优先工单支持；团队版另有专属客户经理一对一跟进。</p>
+</div>
+</div>
+</section>
+
+<section class="block" id="notes">
+<span class="section-tag">CHAPTER 05 · 使用须知</span>
+<h2>使用前请抽两分钟看完这一节。</h2>
+<p class="intro">下面是我们需要在用户协议里写明的常规内容，用更轻松的语气复述一遍。</p>
+<div class="kv">
+<div>
+<div class="k">关于节点</div>
+<div class="v">节点列表会按套餐等级显示，并不是所有用户都能看到全部节点。请勿尝试通过技术手段绕过等级限制。</div>
+</div>
+<div>
+<div class="k">关于设备数</div>
+<div class="v">"同时在线"指通过同一订阅链接登录的活跃连接总数。离线后会释放名额，无需人工操作。</div>
+</div>
+<div>
+<div class="k">关于流量</div>
+<div class="v">流量按自然月计算，每月 1 日 0 点重置，未用完部分不结转。每月用量详情可在面板中查看。</div>
+</div>
+<div>
+<div class="k">关于客户端</div>
+<div class="v">小白云本身不提供专有客户端下载。请使用你信任的开源客户端，并只在官网下载安装包，避免来源不明的修改版。</div>
+</div>
+<div>
+<div class="k">关于付款</div>
+<div class="v">付款后即时开通订阅；如未收到邮件，请先检查垃圾邮件文件夹，再通过工单联系我们补发。</div>
+</div>
+<div>
+<div class="k">关于协议</div>
+<div class="v">本服务为面向中国大陆地区用户的常规网络代理订阅工具，请遵守你所在地区的法律法规与平台服务条款。</div>
+</div>
+</div>
+</section>
+
+<section class="block" id="faq">
+<span class="section-tag">CHAPTER 06 · 常见问题</span>
+<h2>开始之前大家常问的几件事。</h2>
+<p class="intro">以下是开通前后最常被问到的问题与答复。如果你有更具体的情况，欢迎直接发工单告诉我们。</p>
+<ol class="faq">
+<li>
+<h3>我是第一次用代理工具，能用小白云吗？</h3>
+<p>可以。建议先从基础版开始熟悉节点切换和订阅链接的概念；用满一个月再考虑是否升级到旗舰版，避免一开始就买到用不完的流量。</p>
+</li>
+<li>
+<h3>订阅链接应该怎么导入到客户端？</h3>
+<p>在客户端里找到"从剪贴板导入"或"添加订阅"按钮，把邮件里的链接粘贴进去即可。不同客户端按钮位置不同，但流程几乎一致。</p>
+</li>
+<li>
+<h3>为什么我连上之后看视频还是卡？</h3>
+<p>先观察客户端显示的延迟数值——超过 200ms 时切换到距离更近的节点常常能改善。如果是晚上高峰时段，可以换个线路类型试试。</p>
+</li>
+<li>
+<h3>流量用完会自动停吗？</h3>
+<p>会。当月套餐流量耗尽后，订阅链接仍有效，但节点会切换到限速模式，避免产生超额费用；下月 1 日恢复。</p>
+</li>
+<li>
+<h3>可以同时在手机和电脑上登录吗？</h3>
+<p>可以。基础版允许 3 台、旗舰版 5 台、团队版 20 台。超过上限后会挤掉最早登录的设备。</p>
+</li>
+<li>
+<h3>年付比月付便宜多少，可以中途升级吗？</h3>
+<p>年付按月付价格的 10 倍再打 8.3 折计算。中途升级时，已支付金额会按比例折算抵扣新套餐差价，可联系客服核算。</p>
+</li>
+<li>
+<h3>不想继续用了，能退款吗？</h3>
+<p>开通后 7 天内、未使用超过 1GB 流量的订单可申请全额退款；超过 7 天或用量达标的订单，按已使用天数按比例结算。</p>
+</li>
+<li>
+<h3>工单多久会有人回？</h3>
+<p>基础版在工作日 10:00 — 22:00 内 4 小时内回复；旗舰版 7×24 优先工单 1 小时内首次响应；团队版有专属客户经理实时跟进。</p>
+</li>
+</ol>
+</section>
+
+<footer class="foot">
+<span>© 2026 小白云 Little · 一朵愿意陪你慢慢连的小云。</span>
+<span><a href="#top">回到顶部 ↑</a></span>
+</footer>
+</main>
+</div><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
